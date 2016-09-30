@@ -10,3 +10,6 @@ the picture show the all of player ,might close to three hundred thousand player
 one game of field need to ten player add this game  
 ![player game detail](https://github.com/JasonHome123/python/blob/master/ShowImg/%E6%93%B7%E5%8F%965.PNG)  
 this picture show the python console line to specific player game detail  
+
+
+Code link : [BigDataReserch.py](https://github.com/JasonHome123/python/blob/master/BigDataReserch.py)
