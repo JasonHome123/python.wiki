@@ -1,4 +1,3 @@
-# TestTxtsync_Server.py #
 This server use Socket protocol 
 
 open the socket port wait to user client connect
