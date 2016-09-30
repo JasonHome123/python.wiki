@@ -1,3 +1,4 @@
+# TestTxtsync_Server.py #
 This server use Socket protocol 
 
 open the socket port wait to user client connect
@@ -22,3 +23,5 @@ user send "Myname is : Test_1"
 4. return user client "Your name is Test_1"
 5. loop this process.....
 
+
+Code link [TestTxtsync_Server.py](https://github.com/JasonHome123/python/blob/master/TestTxtsync_Server.py "TestTxtsync_Server.py")
