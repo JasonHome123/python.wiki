@@ -19,4 +19,4 @@ simple recognize result:
 ![Simple result](https://github.com/JasonHome123/python/blob/master/ShowImg/%E6%93%B7%E5%8F%96.PNG)  
 
 
-Code link : [https://github.com/JasonHome123/python/blob/master/Google_play_sound.py](Google_play_sound.py)
+Code link : [Google_play_sound.py](https://github.com/JasonHome123/python/blob/master/Google_play_sound.py)
